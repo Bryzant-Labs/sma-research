@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "title": "SMA Research Platform — Track-A Open-Science Release (5q Spinal Muscular Atrophy, MONDO:0019079) v2026.12.13",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-13",
+    "version": "2026.12.13",
+    "description": "<p>Versioned Track-A (<strong>CC BY 4.0</strong>) open-science release of the <strong>SMA Research Platform</strong> (<a href=\"https://sma-research.info\">https://sma-research.info</a>), dedicated exclusively to <strong>5q spinal muscular atrophy</strong> (<code>MONDO:0019079</code>, <code>ORPHA:70</code>, <code>MeSH:D009134</code>; strictly distinct from alpha smooth muscle actin / <code>ACTA2</code>).</p><p><strong>Bundle Contents (Parquet + Read-Only DuckDB + RO-Crate JSON-LD):</strong> Curated 46 mechanism-axis metadata and Track-A summaries, grounded literature findings and contradiction index, curated 5q SMA target/drug/trial/biomarker catalogs, SMA Falsification &amp; Kill-Switch Ledger, Open-SMA-Atlas v2.1 derived cohort summary statistics, gnomAD v4 5-ancestry epitope safety tables, 5-Organ Pediatric Safety Firewall, and Post-SMN Combination-Therapy Matrix.</p><p><strong>Two-Track License Firewall Compliance:</strong> This Zenodo dataset contains <em>strictly Track-A CC BY 4.0 data</em>. All Track-B non-commercial academic assets (raw or derived AlphaFold 3 files/views, Apple SimpleFold2-3B outputs under LICENSE_MODEL, AlphaFold Kinome CC BY-NC 4.0 annotations, AlphaGenome 2 non-commercial outputs, and BindCraft2 benchmarks) as well as any unpublished patent-tracked chemical structures or proprietary sequences are strictly excluded from this deposit.</p><p><strong>Epistemic Scope:</strong> Computational analyses are hypothesis-generating research tools and do not constitute wet-lab validation or clinical advice.</p>",
+    "creators": [
+      {
+        "name": "Fischer, Christian",
+        "affiliation": "Bryzant Labs, Leipzig, Germany"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "language": "eng",
+    "keywords": [
+      "5q spinal muscular atrophy",
+      "MONDO:0019079",
+      "ORPHA:70",
+      "SMN1",
+      "SMN2",
+      "neuromuscular junction",
+      "motor neuron disease",
+      "post-SMN combination therapy",
+      "negative results",
+      "FAIR data",
+      "RO-Crate",
+      "Parquet",
+      "DuckDB"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://sma-research.info",
+        "relation": "isSupplementTo",
+        "scheme": "url",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/Bryzant-Labs/sma-research",
+        "relation": "isDerivedFrom",
+        "scheme": "url",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "10.17605/osf.io/q2fg7",
+        "relation": "references",
+        "scheme": "doi",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "10.17605/osf.io/zhwm4",
+        "relation": "references",
+        "scheme": "doi",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "10.17605/osf.io/urjwy",
+        "relation": "references",
+        "scheme": "doi",
+        "resource_type": "other"
+      }
+    ],
+    "subjects": [
+      {
+        "term": "5q spinal muscular atrophy",
+        "identifier": "http://purl.obolibrary.org/obo/MONDO_0019079",
+        "scheme": "url"
+      },
+      {
+        "term": "Spinal muscular atrophy",
+        "identifier": "https://www.orpha.net/en/disease/detail/70",
+        "scheme": "url"
+      }
+    ],
+    "notes": "After Zenodo mints the Concept DOI and Version DOI, copy the Concept DOI into CITATION.cff, axis BibTeX templates (citation_doi), and /api-guide/."
+  }
+}

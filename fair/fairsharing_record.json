@@ -1,0 +1,76 @@
+{
+  "record_type": "database",
+  "name": "SMA Research Platform",
+  "abbreviation": "SMA-RP",
+  "homepage": "https://sma-research.info",
+  "description": "Independent open-science computational, structural, and literature evidence knowledgebase dedicated exclusively to 5q spinal muscular atrophy (MONDO:0019079, ORPHA:70, MeSH:D009134; strictly distinct from alpha-SMA / ACTA2). Provides 46 mechanism research axes, grounded PubMed/PMC literature findings, ClinicalTrials.gov and biomarker catalogs, a searchable SMA Falsification & Kill-Switch Ledger, Open-SMA-Atlas v2.1 single-cell and spatial cohort summaries, Post-SMN Combination-Therapy Matrix, derived structural/MD catalogs, REST API v2, Streamable HTTP MCP server, and Track-A CC BY 4.0 Parquet/DuckDB/RO-Crate bulk releases.",
+  "status": "ready",
+  "year_created": 2026,
+  "countries": ["Germany"],
+  "maintainers": [
+    {
+      "name": "Christian Fischer",
+      "organization": "Bryzant Labs",
+      "email": "christian@sma-research.info",
+      "wikidata": "https://www.wikidata.org/wiki/Q139990220"
+    }
+  ],
+  "domains": [
+    "Rare Diseases",
+    "Neuromuscular Disorders",
+    "Neuroscience",
+    "Structural Biology",
+    "Computational Drug Discovery",
+    "Transcriptomics"
+  ],
+  "taxonomies": [
+    "Homo sapiens (NCBITaxon:9606)",
+    "Mus musculus (NCBITaxon:10090)",
+    "Danio rerio (NCBITaxon:7955)"
+  ],
+  "disease_ontologies": [
+    "MONDO:0019079",
+    "ORPHA:70",
+    "MeSH:D009134"
+  ],
+  "standards_implemented": [
+    "MONDO Disease Ontology",
+    "Orphanet Rare Disease Ontology (ORDO)",
+    "HGNC Gene Nomenclature",
+    "UniProtKB",
+    "ChEMBL",
+    "Gene Ontology (GO)",
+    "Human Phenotype Ontology (HPO)",
+    "OpenAPI 3.0",
+    "RO-Crate 1.1 (JSON-LD)",
+    "Bioschemas (Protein, Gene, Dataset, DataCatalog)",
+    "Model Context Protocol (MCP Streamable HTTP JSON-RPC 2.0)",
+    "Apache Parquet",
+    "BibTeX / CFF 1.2.0"
+  ],
+  "data_formats": [
+    "JSON",
+    "CSV",
+    "Apache Parquet",
+    "DuckDB",
+    "Markdown",
+    "BibTeX",
+    "SDF",
+    "PDF",
+    "JSON-LD"
+  ],
+  "access_and_licensing": {
+    "data_access": "Open public read access (no registration required); CORS enabled for read-only public GET endpoints",
+    "track_a_license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "code_license": "AGPL-3.0 (https://github.com/Bryzant-Labs/sma-research)",
+    "track_b_non_commercial_notice": "Derived views/metrics from AlphaFold 3, Apple SimpleFold2-3B (LICENSE_MODEL), AlphaFold Kinome (CC BY-NC 4.0), and AlphaGenome 2 are explicitly badged as Track-B non-commercial academic only and excluded from Track-A CC BY 4.0 bulk downloads."
+  },
+  "links": {
+    "api_docs": "https://sma-research.info/api-guide/",
+    "openapi": "https://sma-research.info/api/v2/openapi.json",
+    "mcp_discovery": "https://sma-research.info/.well-known/mcp.json",
+    "source_code": "https://github.com/Bryzant-Labs/sma-research",
+    "methods": "https://sma-research.info/methods/",
+    "llms_txt": "https://sma-research.info/llms.txt"
+  }
+}

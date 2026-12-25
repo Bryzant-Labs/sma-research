@@ -1,0 +1,138 @@
+{
+  "name": "SMA Research Platform",
+  "biotoolsID": "sma-research-platform",
+  "homepage": "https://sma-research.info",
+  "description": "Open computational, structural, and literature evidence resource dedicated exclusively to 5q spinal muscular atrophy (MONDO:0019079, ORPHA:70, MeSH:D009134; strictly distinct from alpha-SMA / ACTA2). Integrates 46 mechanism-based research axes, grounded PubMed/PMC literature findings, derived AlphaFold 3 3D/PAE and OpenMM MD catalogs, a living Falsification & Kill-Switch Ledger, Open-SMA-Atlas v2.1 cohort summaries, Post-SMN Combination-Therapy Matrix, REST API v2, Streamable HTTP MCP server, and Track-A CC BY 4.0 Parquet/DuckDB/RO-Crate releases.",
+  "toolType": [
+    "Database portal",
+    "Web API",
+    "Web application"
+  ],
+  "topic": [
+    {
+      "term": "Rare diseases",
+      "uri": "http://edamontology.org/topic_3325"
+    },
+    {
+      "term": "Pathology",
+      "uri": "http://edamontology.org/topic_0634"
+    },
+    {
+      "term": "Structure analysis",
+      "uri": "http://edamontology.org/topic_0081"
+    },
+    {
+      "term": "Drug discovery",
+      "uri": "http://edamontology.org/topic_3336"
+    },
+    {
+      "term": "Computational biology",
+      "uri": "http://edamontology.org/topic_3307"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "term": "Data retrieval",
+          "uri": "http://edamontology.org/operation_2422"
+        },
+        {
+          "term": "Query and retrieval",
+          "uri": "http://edamontology.org/operation_0224"
+        }
+      ],
+      "output": [
+        {
+          "data": {
+            "term": "Report",
+            "uri": "http://edamontology.org/data_2048"
+          },
+          "format": [
+            {
+              "term": "JSON",
+              "uri": "http://edamontology.org/format_3464"
+            },
+            {
+              "term": "CSV",
+              "uri": "http://edamontology.org/format_3752"
+            }
+          ]
+        }
+      ],
+      "note": "Public read-only REST API v2 (/api/v2/openapi.json), Streamable HTTP MCP server (/mcp), and Track-A CC BY 4.0 Parquet/DuckDB/RO-Crate downloads."
+    }
+  ],
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "Mac"
+  ],
+  "language": [
+    "Python",
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "maturity": "Mature",
+  "version": [
+    "2026.12.13"
+  ],
+  "link": [
+    {
+      "url": "https://github.com/Bryzant-Labs/sma-research",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://sma-research.info/api/v2/openapi.json",
+      "type": [
+        "Service"
+      ],
+      "note": "OpenAPI 3.0 specification for public REST API v2"
+    },
+    {
+      "url": "https://sma-research.info/.well-known/mcp.json",
+      "type": [
+        "Service"
+      ],
+      "note": "Public read-only Model Context Protocol (MCP) discovery manifest"
+    }
+  ],
+  "documentation": [
+    {
+      "url": "https://sma-research.info/api-guide/",
+      "type": [
+        "API documentation"
+      ]
+    },
+    {
+      "url": "https://sma-research.info/methods/",
+      "type": [
+        "General"
+      ],
+      "note": "Scientific methods, epistemic tiers, and Two-Track licensing firewall"
+    }
+  ],
+  "credit": [
+    {
+      "name": "Christian Fischer",
+      "email": "christian@sma-research.info",
+      "typeEntity": "Person",
+      "typeRole": [
+        "Primary contact",
+        "Maintainer"
+      ]
+    },
+    {
+      "name": "Bryzant Labs",
+      "url": "https://sma-research.info/about/",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Provider"
+      ]
+    }
+  ]
+}

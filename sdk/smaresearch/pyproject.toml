@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smaresearch"
+version = "0.2.0"
+description = "Official lightweight Python SDK and MCP client for the SMA Research Platform (https://sma-research.info) — 5q Spinal Muscular Atrophy (MONDO:0019079)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "AGPL-3.0-or-later"}
+authors = [
+    {name = "Christian Fischer", email = "christian@sma-research.info"},
+    {name = "Bryzant Labs"}
+]
+keywords = [
+    "spinal-muscular-atrophy",
+    "sma",
+    "5q-sma",
+    "bioinformatics",
+    "drug-discovery",
+    "alphafold3",
+    "mcp",
+    "open-science"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps."
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://sma-research.info"
+Documentation = "https://sma-research.info/api-guide/"
+Repository = "https://github.com/Bryzant-Labs/sma-research"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

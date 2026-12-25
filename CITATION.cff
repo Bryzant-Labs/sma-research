@@ -1,35 +1,50 @@
 cff-version: 1.2.0
-message: "If you use this data, please cite it as below."
-title: "SMA Research -- Open Computational Drug Discovery"
-abstract: >-
-  Open-source computational drug discovery data and findings for
-  Spinal Muscular Atrophy (SMA). Includes 40,000+ compute jobs
-  across AlphaFold 3, Boltz-2, Chai-1, DiffDock, GROMACS MD,
-  GenMol, and ADMET screening. Pipeline v2.5 with three knowledge
-  gates and multi-method consensus. 96 pipeline-complete compounds
-  targeting ROCK2 and emerging axes (p38/MK2, NRF2-KEAP1, Kv2.1).
-  All artifacts released under CC-BY-4.0.
+message: "If you use data, research axis dossiers, or software from the SMA Research Platform, please cite it using this metadata."
 type: dataset
+title: "SMA Research Platform: Open Computational, Structural & Literature Evidence Commons for 5q Spinal Muscular Atrophy (MONDO:0019079)"
+version: "2026.12.13"
+date-released: "2026-12-13"
+url: "https://sma-research.info"
+repository-code: "https://github.com/Bryzant-Labs/sma-research"
+license: "CC-BY-4.0"
+abstract: >-
+  Independent open-science computational, structural, and literature evidence
+  platform dedicated exclusively to 5q spinal muscular atrophy (MONDO:0019079,
+  ORPHA:70, MeSH:D009134; strictly distinct from alpha-SMA / ACTA2). Organizes
+  46 mechanism-based research axes, grounded literature findings, clinical trial
+  and biomarker catalogs, a living Falsification & Kill-Switch Ledger, Post-SMN
+  Combination-Therapy Matrix, and Track-A CC BY 4.0 Parquet/DuckDB/RO-Crate
+  releases (strictly separated from Track-B non-commercial academic derived
+  structural views).
 authors:
   - family-names: "Fischer"
     given-names: "Christian"
-    affiliation: "Bryzant Labs"
-    email: "christian@bryzant.com"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-repository-code: "https://github.com/Bryzant-Labs/sma-research"
-url: "https://sma-research.info"
-license: CC-BY-4.0
+    affiliation: "Bryzant Labs, Leipzig, Germany"
+    email: "christian@sma-research.info"
+    website: "https://sma-research.info/about/"
 keywords:
-  - spinal muscular atrophy
-  - SMA
-  - drug discovery
-  - computational biology
-  - ROCK2
-  - AlphaFold 3
-  - Boltz-2
-  - molecular dynamics
-  - NVIDIA NIM
-  - ADMET
-  - open science
-date-released: 2026-05-27
-version: "2026.05.27"
+  - "5q spinal muscular atrophy"
+  - "MONDO:0019079"
+  - "ORPHA:70"
+  - "SMN1"
+  - "SMN2"
+  - "neuromuscular junction"
+  - "post-SMN combination therapy"
+  - "computational structural biology"
+  - "open science"
+  - "FAIR data"
+identifiers:
+  - type: url
+    value: "https://sma-research.info"
+    description: "Canonical web portal and REST API v2 / Remote MCP endpoint"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q139990211"
+    description: "Wikidata Organization Identifier (Bryzant Labs / SMA Research Platform)"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q139990220"
+    description: "Wikidata Person Identifier (Christian Fischer)"
+contact:
+  - family-names: "Fischer"
+    given-names: "Christian"
+    email: "christian@sma-research.info"
+    affiliation: "Bryzant Labs"
