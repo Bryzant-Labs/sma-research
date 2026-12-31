@@ -2,20 +2,25 @@ cff-version: 1.2.0
 message: "If you use data, research axis dossiers, or software from the SMA Research Platform, please cite it using this metadata."
 type: dataset
 title: "SMA Research Platform: Open Computational, Structural & Literature Evidence Commons for 5q Spinal Muscular Atrophy (MONDO:0019079)"
-version: "2026.12.13"
-date-released: "2026-12-13"
+version: "2026.12.31"
+date-released: "2026-12-31"
 url: "https://sma-research.info"
 repository-code: "https://github.com/Bryzant-Labs/sma-research"
 license: "CC-BY-4.0"
 abstract: >-
-  Independent open-science computational, structural, and literature evidence
-  platform dedicated exclusively to 5q spinal muscular atrophy (MONDO:0019079,
-  ORPHA:70, MeSH:D009134; strictly distinct from alpha-SMA / ACTA2). Organizes
-  46 mechanism-based research axes, grounded literature findings, clinical trial
-  and biomarker catalogs, a living Falsification & Kill-Switch Ledger, Post-SMN
-  Combination-Therapy Matrix, and Track-A CC BY 4.0 Parquet/DuckDB/RO-Crate
-  releases (strictly separated from Track-B non-commercial academic derived
-  structural views).
+  Independent open-science computational, structural, multi-omics, and
+  literature evidence platform dedicated exclusively to 5q spinal muscular
+  atrophy (MONDO:0019079, ORPHA:70, MeSH:D009134; strictly distinct from
+  alpha-SMA / ACTA2, and strictly distinguishing causal gene SMN1
+  ENSG00000172062 from modifier paralog SMN2 ENSG00000205571). Provides 57 live
+  mechanism-based research axes (v15p3), the dynamic PostgreSQL-backed
+  Open-SMA-Atlas V19.4 (124 cohorts, 15,734 genes, 3,215 CSF proteomics
+  proteins, 68 falsification benchmarks), 1,705 public explicit-solvent OpenMM
+  molecular dynamics runs including 37 Track-A Public MIT V232_R8 Marathon MD
+  seals (17,350 ns), a living Falsification & Kill-Switch Ledger, OpenFE 1.13.0
+  alchemical RBFE benchmarks, and a public read-only REST API v2 + 15-tool
+  Remote MCP endpoint. Strictly excludes Track-B non-commercial raw model
+  outputs and private backend infrastructure.
 authors:
   - family-names: "Fischer"
     given-names: "Christian"
@@ -28,6 +33,8 @@ keywords:
   - "ORPHA:70"
   - "SMN1"
   - "SMN2"
+  - "Open-SMA-Atlas"
+  - "molecular dynamics"
   - "neuromuscular junction"
   - "post-SMN combination therapy"
   - "computational structural biology"
@@ -37,6 +44,9 @@ identifiers:
   - type: url
     value: "https://sma-research.info"
     description: "Canonical web portal and REST API v2 / Remote MCP endpoint"
+  - type: url
+    value: "https://github.com/Bryzant-Labs/sma-research-open-data"
+    description: "Companion Zenodo-ready open-data and export-firewall verification release (v2026.12.31)"
   - type: url
     value: "https://www.wikidata.org/wiki/Q139990211"
     description: "Wikidata Organization Identifier (Bryzant Labs / SMA Research Platform)"
